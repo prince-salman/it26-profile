@@ -1,0 +1,17 @@
+{
+  "nim": "001202400001",
+  "name": "Nama Lengkap",
+  "major": "Information Technology",
+  "batch": 2024,
+  "specialization": "Software Engineering", 
+  "skills": ["React", "Node.js", "Python"],
+  "github_username": "username_github",
+  "projects": [
+    {
+      "project_name": "Sistem Informasi Presensi PresUniv",
+      "description": "Aplikasi tracking kehadiran mahasiswa berbasis GPS.",
+      "tech_stack": ["Flutter", "Firebase"],
+      "repository_url": "https://github.com/..."
+    }
+  ]
+}
